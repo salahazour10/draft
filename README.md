@@ -12,7 +12,7 @@ Small draft projects built by Muse for Salah, uploaded here on request.
 
 | Project | Description | Added |
 |---|---|---|
-| _none yet_ | First draft lands here when Salah asks for one | — |
+| [shoulder](shoulder/) | Shoulder & Adhesive Capsulitis Physiotherapy Guide — interactive animated routine | 2026-12-08 |
 
 ## How to use a draft
 
