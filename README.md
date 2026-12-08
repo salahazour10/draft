@@ -13,7 +13,7 @@ Small draft projects built by Muse for Salah, uploaded here on request.
 
 | Project | Description | Added |
 |---|---|---|
-| [shoulder](shoulder/) | Shoulder & Adhesive Capsulitis Physiotherapy Guide — interactive animated routine | 2026-12-08 |
+| [shoulder](shoulder/) | Shoulder & Adhesive Capsulitis Physiotherapy Guide — interactive animated routine. Live at draft.borealdream.ca/shoulder — note: its Cloudflare Worker deploys the `shoulder/` folder as site root (see its README) | 2026-12-08 |
 
 ## How to use a draft
 
