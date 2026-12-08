@@ -1,0 +1,9 @@
+name = "draft"
+compatibility_date = "2026-12-08"
+
+# The Worker serves the shoulder/ folder as its site root.
+# This config exists so `wrangler deploy` never has to auto-detect the
+# static directory — auto-detection failed (build of 8715cc4, Dec 8 2026)
+# once shoulder/index.html was removed to make / return 404.
+[assets]
+directory = "./shoulder"
