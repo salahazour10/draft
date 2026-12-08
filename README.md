@@ -7,6 +7,7 @@ Small draft projects built by Muse for Salah, uploaded here on request.
 - One folder per project, named in kebab-case: `<project-name>/`
 - Each project folder is self-contained — its files, plus a short `README.md` inside the folder explaining what it is and how to open/run it
 - Nothing here is production. If a draft grows up, it moves to its own repo.
+- **Noindex:** every page here stays out of search results — root `robots.txt` blocks all crawlers, `_headers` sends `X-Robots-Tag: noindex, nofollow` on every response, and each HTML file also carries a `<meta name="robots" content="noindex, nofollow">` tag.
 
 ## Projects
 
